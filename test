@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimonials Slider</title>
+
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background: #f5f5f5;
+  }
+
+  .swiper {
+    padding: 40px 0;
+  }
+
+  .testimonial-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    max-width: 320px;
+    text-align: center;
+    margin: auto;
+  }
+
+  .testimonial-stars {
+    color: #ffb400;
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .testimonial-text {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 15px;
+  }
+
+  .testimonial-user {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .testimonial-user img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+
+  .testimonial-name {
+    font-weight: bold;
+  }
+
+  .testimonial-location {
+    font-size: 12px;
+    color: gray;
+  }
+</style>
+</head>
+<body>
+
+<!-- Swiper Container -->
+<div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+    <!-- Slide 1 -->
+    <div class="swiper-slide">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-text">
+          “The Global Mindset journey helped me understand cultural nuances that changed how I approach projects.”
+        </div>
+        <div class="testimonial-user">
+          <img src="https://via.placeholder.com/40" alt="Priya"/>
+          <div>
+            <div class="testimonial-name">Priya</div>
+            <div class="testimonial-location">Singapore</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="swiper-slide">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-text">
+          “This program gave me tools to collaborate more effectively across regions.”
+        </div>
+        <div class="testimonial-user">
+          <img src="https://via.placeholder.com/40" alt="Alex"/>
+          <div>
+            <div class="testimonial-name">Alex</div>
+            <div class="testimonial-location">London</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add more slides as needed -->
+  </div>
+
+  <!-- Navigation & Pagination -->
+  <div class="swiper-button-next"></div>
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-pagination"></div>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 3,
+    spaceBetween: 20,
+    loop: true,
+    autoplay: { delay: 3000, disableOnInteraction: false },
+    pagination: { el: ".swiper-pagination", clickable: true },
+    navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+    breakpoints: { 0: { slidesPerView: 1 }, 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }
+  });
+</script>
+
+</body>
+</html>
